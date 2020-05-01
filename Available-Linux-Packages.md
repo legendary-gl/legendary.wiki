@@ -1,6 +1,9 @@
 This is a non-exhaustive list of Linux distributions where Legendary is available as a package for the native package manager. Note that these packages are unofficial unless otherwise stated.
 
 #### Arch (AUR)
+
+AUR page: https://aur.archlinux.org/packages/legendary/
+
 Please note that for the command below to work, you will need to have the package [yay](https://aur.archlinux.org/packages/yay/) installed or a different AUR helper (such as yaourt).
 
 If yay is not installed first, run this step. Otherwise, skip this step.
