@@ -14,3 +14,12 @@ Run this to install Legendary:
 ```bash
 yay -S legendary
 ```
+
+#### Fedora
+
+Available in official Fedora [repositories](https://src.fedoraproject.org/rpms/legendary).
+
+Run this to install Legendary:
+```
+sudo dnf install legendary
+```
