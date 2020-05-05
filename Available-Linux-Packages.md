@@ -1,6 +1,7 @@
 This is a non-exhaustive list of Linux distributions where Legendary is available as a package for the native package manager. Note that these packages are unofficial unless otherwise stated.
 
 #### Arch (AUR)
+[![AUR version](https://img.shields.io/aur/version/legendary?style=flat-square)](https://aur.archlinux.org/packages/legendary/)
 
 AUR page: https://aur.archlinux.org/packages/legendary/
 
@@ -16,6 +17,7 @@ yay -S legendary
 ```
 
 #### Fedora
+[![Fedora package](https://img.shields.io/fedora/v/legendary?style=flat-square)](https://src.fedoraproject.org/rpms/legendary)
 
 Available in official Fedora [repositories](https://src.fedoraproject.org/rpms/legendary).
 
