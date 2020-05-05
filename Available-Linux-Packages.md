@@ -25,3 +25,6 @@ Run this to install Legendary:
 ```
 sudo dnf install legendary
 ```
+
+#### openSUSE
+Available in openSUSE [community repositories](https://software.opensuse.org/package/legendary).
