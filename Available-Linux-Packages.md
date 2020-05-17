@@ -9,7 +9,9 @@ Please note that for the command below to work, you will need to have the packag
 
 If yay is not installed first, run this step. Otherwise, skip this step.
 ```bash
-sudo pacman -S yay
+git clone https://aur.archlinux.org/yay.git
+cd yay/
+makepkg -si
 ```
 Run this to install Legendary:
 ```bash
