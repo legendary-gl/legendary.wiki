@@ -30,3 +30,11 @@ sudo dnf install legendary
 
 #### openSUSE
 Available in openSUSE [community repositories](https://software.opensuse.org/package/legendary).
+
+#### Gentoo
+
+Available in [::guru](https://wiki.gentoo.org/wiki/Project:GURU). You'll need to [add the repository](https://wiki.gentoo.org/wiki/Ebuild_repository) “guru”.
+
+``` shell
+emerge games-util/legendary
+```
