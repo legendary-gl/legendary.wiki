@@ -1,5 +1,5 @@
 ## This is a list of workarounds to get games running on Linux.
-This list generally assumes you're using Proton as described in the [Using Proton inside Legendary](https://github.com/derrod/legendary/wiki/Using-Proton-inside-Legendary) page of the wiki.
+This list generally assumes you're using Proton as described in the [Using Proton](https://github.com/derrod/legendary/wiki/Using-Proton) page of the wiki.
 
 Also, this is very WIP and will be edited/expanded upon with new games/game updates
 
