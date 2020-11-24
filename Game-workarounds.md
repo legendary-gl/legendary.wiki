@@ -6,9 +6,11 @@ Also, this is very WIP and will be edited/expanded upon with new games/game upda
 ***
 
 ### Elite Dangerous
-Elite Dangerous requires a special Wine Mono version (which can be downloaded from [redmcg/wine-mono](https://github.com/redmcg/wine-mono/releases/)) and one-time usage of a Windows VM/PC.
+Elite Dangerous requires a custom Wine Mono version (which can be downloaded from [redmcg/wine-mono](https://github.com/redmcg/wine-mono/releases/)) and one-time usage of a Windows VM/PC.
 
-Once you have that downloaded, open your Terminal Emulator, set the `STEAM_COMPAT_DATA_PATH` variable to your Proton prefix (using `export` to set variables) and set `WINEPREFIX` to `$STEAM_COMPAT_DATA_PATH/pfx` (the `pfx` folder inside your Proton prefix, which is your wine prefix)
+First, try launching the game once with Proton and a Prefix set. This will create necessary directorys and fail with `The entry point method could not be loaded...`
+
+Once you have the custom Mono version, open your Terminal Emulator, set the `STEAM_COMPAT_DATA_PATH` variable to your Proton prefix (using `export` to set variables) and set `WINEPREFIX` to `$STEAM_COMPAT_DATA_PATH/pfx` (the `pfx` folder inside your Proton prefix, which is your wine prefix)
 
 Lastly, navigate to your Proton installation (by default in `/home/$USER/.steam/steam/steamapps/common`), into the `dist` folder, `bin` folder and then start `wine64` with the arguments `msiexec /i /path/to/your/wine-mono-5.1.1.2_ED-x86.msi`. A one-liner for all of that, assuming you have Proton 5.13 stored inside your default steam folder and the latest wine-mono is in your Downloads folder, would be `/home/$USER/.steam/steam/steamapps/common/Proton 5.13/dist/bin/wine64 msiexec /i /home/$USER/Downloads/wine-mono-5.1.1.2_ED-x86.msi`
 
