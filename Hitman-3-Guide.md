@@ -51,6 +51,8 @@ dxgi.nvapiHack = False
 ```
 This file can be whereever, but for simplicity I created it in the game's installation directory.
 
+Credit for this belongs to u/ApprehensiveDraw5 on reddit who originally figured this out: https://www.reddit.com/r/HiTMAN/comments/l1bilt/hitman_3_with_wineproton/gk2nn8y/
+
 # Setting up legendary
 
 In order for the game to successfully launch we need to specify at least the prefix and DXVK config file:
