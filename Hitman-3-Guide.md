@@ -8,9 +8,9 @@ Note that this is using stock wine-staging without any custom patches or enhance
 - Install DXVK manually (`WINEPREFIX=/my/prefix ./setup_dxvk.sh install`)
 - Install vkd3d manually (`WINEPREFIX=/my/prefix ./setup_vkd3d_proton.sh install`)
 
-## Registry hacks (6.0-staging only)
+## Registry hacks (possible wine 6.0 only)
 
-*For some reason* this seems to be required with 6.0-staging. I've seen at least one report of Proton-GE 5.21 working fine with just the DXVK configuration file change below, although I personally wasn't able to run the game with any Proton version at all.
+*For some reason* this seems to be required with 6.0-staging, otherwise the game will crash near the end of the IOI logo video. I've seen at least one report of Proton-GE 5.21 working fine with just the DXVK configuration file change below, although I personally wasn't able to run the game with any Proton version at all.
 
 Either way, here's what to do:
 * Make sure wine isn't running anything (`wineserver -k`)
