@@ -5,17 +5,12 @@ This is a non-exhaustive list of Linux distributions where Legendary is availabl
 
 AUR page: https://aur.archlinux.org/packages/legendary/
 
-Please note that for the command below to work, you will need to have the package [yay](https://aur.archlinux.org/packages/yay/) installed or a different [AUR helper](https://wiki.archlinux.org/index.php/AUR_helpers).
+Either install the package through your favorite [AUR helper](https://wiki.archlinux.org/index.php/AUR_helpers) or follow these steps to accomplish the same manually:
 
-If yay is not installed first, run this step. Otherwise, skip this step.
 ```bash
-git clone https://aur.archlinux.org/yay.git
-cd yay/
-makepkg -si
-```
-Run this to install Legendary:
-```bash
-yay -S legendary
+git clone https://aur.archlinux.org/legendary.git
+cd legendary/
+makepkg --cleanbuild --syncdeps --install --clean --rmdeps
 ```
 
 #### Fedora
