@@ -8,6 +8,8 @@ Note that this is using stock wine-staging without any custom patches or enhance
 - Install DXVK manually (`WINEPREFIX=/my/prefix ./setup_dxvk.sh install`)
 - Install vkd3d manually (`WINEPREFIX=/my/prefix ./setup_vkd3d_proton.sh install`)
 
+While HITMAN 3 is DX12 only, DXVK's DXGI implementation seems to be required for this to work properly. Using only WINE's native version did result in the game crashing on startup.
+
 ## Registry hacks (possible wine 6.0 only)
 
 *For some reason* this seems to be required with 6.0-staging, otherwise the game will crash near the end of the IOI logo video. I've seen at least one report of Proton-GE 5.21 working fine with just the DXVK configuration file change below, although I personally wasn't able to run the game with any Proton version at all.
