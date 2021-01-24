@@ -10,9 +10,9 @@ Note that this is using stock wine-staging without any custom patches or enhance
 
 While HITMAN 3 is DX12 only, DXVK's DXGI implementation seems to be required for this to work properly. Using only WINE's native version did result in the game crashing on startup.
 
-## Registry hacks (possible wine 6.0 only)
+## Registry hacks (possibly wine 6.0 only)
 
-*For some reason* this seems to be required with 6.0-staging, otherwise the game will crash near the end of the IOI logo video. I've seen at least one report of Proton-GE 5.21 working fine with just the DXVK configuration file change below, although I personally wasn't able to run the game with any Proton version at all.
+*For some reason* this seems to be required with 6.0, otherwise the game will crash near the end of the IOI logo animation. I've seen at least one report of Proton-GE 5.21 working fine with just the DXVK configuration file change below, although I personally wasn't able to run the game with any Proton version at all.
 
 Either way, here's what to do:
 * Make sure wine isn't running anything (`wineserver -k`)
@@ -60,10 +60,15 @@ Credit for this belongs to u/ApprehensiveDraw5 on reddit who originally figured 
 In order for the game to successfully launch we need to specify at least the prefix and DXVK config file:
 
 ```
+[Eider]
+wine_executable = /opt/wine-staging/bin/wine
+
 [Eider.env]
 WINEPREFIX = /home/user/legendary/HITMAN3/.wine
 DXVK_CONFIG_FILE = /home/user/legendary/HITMAN3/dxvk.conf
 ```
+
+Obviously you'll have to adjust paths to your system.
 
 # Launching
 
