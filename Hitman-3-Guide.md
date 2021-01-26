@@ -1,12 +1,14 @@
-Getting Hitman 3 to run involves a few manual steps. This guide will run you through everything I needed to do to get it successfully running on Ubuntu 20.04 with wine-staging (6.0), DXVK 1.7.3, and vkd3d 2.1. The Nvidia proprietary driver version was 460.32.
+Getting Hitman 3 to run involves a few manual steps. This guide will run you through everything I needed to do to get it successfully running on Ubuntu 20.04 with wine-staging (6.0), DXVK 1.7.3, and vkd3d-proton 2.1. The Nvidia proprietary driver version was 460.32.
 
 Note that this is using stock wine-staging without any custom patches or enhancements, other wine versions may work better.
+
+**Note:** There are some visual glitches present, most of which appear to be fixed in the development version of vkd3d-proton, compiling the latest version yourself is therefore recommended.
 
 # Setting up WINE
 
 - Pick a path for your prefix, then run `WINEPREFIX=/my/prefix winecfg`, and set the Windows version to "Windows 10"
 - Install DXVK manually (`WINEPREFIX=/my/prefix ./setup_dxvk.sh install`)
-- Install vkd3d manually (`WINEPREFIX=/my/prefix ./setup_vkd3d_proton.sh install`)
+- Install vkd3d-proton manually (`WINEPREFIX=/my/prefix ./setup_vkd3d_proton.sh install`)
 
 While HITMAN 3 is DX12 only, DXVK's DXGI implementation seems to be required for this to work properly. Using only WINE's native version did result in the game crashing on startup.
 
