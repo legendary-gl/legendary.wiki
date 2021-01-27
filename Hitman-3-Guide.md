@@ -12,14 +12,14 @@ Note that this is using stock wine-staging without any custom patches or enhance
 
 While HITMAN 3 is DX12 only, DXVK's DXGI implementation seems to be required for this to work properly. Using only WINE's native version did result in the game crashing on startup.
 
-## Registry hacks (possibly not required if your WINE was built with fshack)
+## Registry edits (WINE builds without fullscreen hack [fshack] only)
 
-*For some reason* this seems to be required with 6.0, otherwise the game will crash near the end of the IOI logo animation. I've seen at least one report of Proton-GE 5.21 working fine with just the DXVK configuration file change below, although I personally wasn't able to run the game with any Proton version at all.
+Without the fullscreen hack the game will crash near the end of the IOI logo animation or loading screen (in benchmark mode). The following registry edits will make it run on stock WINE without the hack.
 
-Either way, here's what to do:
-* Make sure wine isn't running anything (`wineserver -k`)
-* Make *doubly* sure it's not running (`killall wineserver`)
-* Open `$WINEPREFIX/system.reg` in a text editor of your choice and append this at the end, then save
+Steps:
+1. Make sure wine isn't running anything (`wineserver -k`)
+2. Make *doubly* sure it's not running (`killall wineserver`)
+3. Open `$WINEPREFIX/system.reg` in a text editor of your choice and append this at the end, then save
 
 ```reg
 [System\\CurrentControlSet\\Control\\DeviceClasses\\{5B45201D-F2F2-4F3B-85BB-30FF1F953599}\\##?#PCI#VEN_0000&DEV_0000&SUBSYS_00000000&REV_00#00000000#{5B45201D-F2F2-4F3B-85BB-30FF1F953599}] 
