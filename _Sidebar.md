@@ -1,4 +1,6 @@
 * [Home](https://github.com/derrod/legendary/wiki)
+* Windows
+  * [Setup Instructions](https://github.com/derrod/legendary/wiki/Setup-Instructions)
 * Linux
   * [Available Linux Packages](https://github.com/derrod/legendary/wiki/Available-Linux-Packages)
   * [Game workarounds](https://github.com/derrod/legendary/wiki/Game-workarounds)
