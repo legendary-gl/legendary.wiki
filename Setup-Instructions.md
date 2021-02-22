@@ -11,7 +11,7 @@ PIP (pip installs packages/python) is, as the name suggests, a package manager f
 I'd recommend PIP over the .EXE method, as legendary will automatically get added to your `%PATH%` (meaning you can use it everywhere) and updates are easy (`pip install legendary-gl -U` to download and install updates)
 
 ### EXE
-For the EXE, technically all you have to do is download it. However, it will not be on your `%PATH%` already, so to use it you'll have to be in the folder it's in to be able to use it. For example, if you placed the EXE inside `C:/Users/Username/Downloads/`, your Command Prompt also has to be in that specific folder for `legendary` to be a recognized command.
+For the EXE, technically all you have to do is [download it](https://github.com/derrod/legendary/releases/latest/download/legendary.exe). However, it will not automatically get added to your `%PATH%`, so to use it you'll have to be in the folder it's in to be able to use it. For example, if you placed the EXE inside `C:/Users/Username/Downloads/`, your Command Prompt also has to be in that specific folder for `legendary` to be a recognized command.
 
 To add legendary to your `%PATH%`, open up a Command Prompt and type in `echo %PATH%`. That will print a list of directories, separated by semicolons (`;`). Pick one of the directories and copy it (right-clicking inside a Command Prompt copies selected text). Then, open up an Explorer window and click inside the "Current working directory" field (marked here in red)   
 ![](https://i.imgur.com/1TAA6aJ.png)  
