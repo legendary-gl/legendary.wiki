@@ -1,6 +1,8 @@
 # New Method
 
-Starting with Legendary 0.20.10 Origin linking/launching is natively supported. On Windows simply run `legendary launch --origin MtMassive` to activate or launch your game. On Linux this requires specifying the WINE binary and prefix where Origin is installed.
+Starting with Legendary 0.20.10 Origin linking/launching is natively supported.
+
+On Windows simply run `legendary launch --origin MtMassive` to activate or launch your game. On Linux this requires specifying the WINE binary and prefix where Origin is installed.
 
 # Old Method
 
