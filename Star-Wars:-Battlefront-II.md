@@ -1,3 +1,9 @@
+# New Method
+
+Starting with Legendary 0.20.10 Origin linking/launching is natively supported. On Windows simply run `legendary launch --origin MtMassive` to activate or launch your game. On Linux this requires specifying the WINE binary and prefix where Origin is installed.
+
+# Old Method
+
 The game is not installed or downloaded via Epic, instead the Epic Games Launcher launches Origin to link your account to install the game.
 This can be done manually to still be able to install and download the game without the Epic Games Launcher.
 
