@@ -1,3 +1,5 @@
+## Note: Using Proton outside of Steam (while possible) is not supported or recommended!
+
 Credit to these instructions go to CommandMC on the Legendary Discord. Thank you!
 ***
 First off, open up Steam and open up its Settings (In the top left corner "Steam" -> "Settings").  
