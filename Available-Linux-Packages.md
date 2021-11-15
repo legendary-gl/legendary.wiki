@@ -13,15 +13,6 @@ cd legendary/
 makepkg --cleanbuild --syncdeps --install --clean --rmdeps
 ```
 
-#### Debian/Ubuntu (DUR)
-DUR page: https://dur.hunterwittenborn.com/packages/legendary/
-```bash
-git clone https://dur.hunterwittenborn.com/legendary.git
-cd legendary/
-makedeb -s
-sudo apt install ./*.deb
-```
-
 #### Fedora
 [![Fedora package](https://img.shields.io/fedora/v/legendary/f32?style=flat-square)](https://src.fedoraproject.org/rpms/legendary)
 
