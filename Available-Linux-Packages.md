@@ -14,7 +14,7 @@ makepkg --cleanbuild --syncdeps --install --clean --rmdeps
 ```
 
 #### Fedora
-[![Fedora package](https://img.shields.io/fedora/v/legendary/f32?style=flat-square)](https://src.fedoraproject.org/rpms/legendary)
+[![Fedora package](https://img.shields.io/fedora/v/legendary/f36?style=flat-square)](https://src.fedoraproject.org/rpms/legendary)
 
 Available in official Fedora [repositories](https://src.fedoraproject.org/rpms/legendary).
 
