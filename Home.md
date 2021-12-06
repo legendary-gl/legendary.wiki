@@ -1,5 +1,5 @@
 Welcome to the legendary wiki!
 
-Right now this place is a little barren, but it will get better!
+Here you will find various notes on Legendary and its usage.
 
-For now you can check out the [lutris wiki](https://github.com/lutris/lutris/wiki) for a lot of tips regarding getting games running that also apply to legendary.
+For tips regarding game-specific setup and issues check out the [EpicLinux wiki](https://github.com/CommandMC/EpicLinux/wiki) as well as the [lutris wiki](https://github.com/lutris/lutris/wiki).
