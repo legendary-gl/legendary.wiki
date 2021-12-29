@@ -7,3 +7,5 @@
     * [Elite: Dangerous](https://github.com/derrod/legendary/wiki/Game-workarounds#elite-dangerous)
     * [Hitman 3](https://github.com/derrod/legendary/wiki/Hitman-3-Guide)
     * [Battlefront 2](https://github.com/derrod/legendary/wiki/Star-Wars:-Battlefront-II)
+* macOS
+  * [CrossOver Setup](https://github.com/derrod/legendary/wiki/CrossOver-Bottle-Setup-(macOS))
