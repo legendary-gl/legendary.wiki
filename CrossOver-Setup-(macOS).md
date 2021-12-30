@@ -27,8 +27,14 @@ Alternatively you can also access this menu from the menu bar after the bottle h
 
 ## 3. Use Bottle in Legendary
 
-If the bottle is named "Legendary" it will be used automatically when using `legendary launch <App Name>` for a non-native application.
-If you wish to use any other bottle you can use the interactive setup using `legendary launch <App Name> --crossover` to choose a bottle and optionally save it to the config file.
+If the bottle is named "Legendary" it will be used automatically when using `legendary launch <App Name>` for a non-native application. That's it, you're gaming.
 
-Alternatively you can use the `--crossover-bottle <Name>` parameter or `crossover_bottle` config option directly.
+For more options when launching a game you can use the interactive setup using `legendary launch <App Name> --crossover` to choose a bottle and optionally save it to the config file.
 
+Alternatively you can run `legendary crossover [App Name]` to set up a an app, or set the global defaults without also launching a game.
+
+Finally you can use the `--crossover-bottle <Name>` parameter or `crossover_bottle` config option directly to set the bottle you want to use on launch.
+
+## Experimental automatic setup
+
+Once CrossOver is installed, skip from Step 0 to here. Run `legendary crossover --download`, this will guide you through a mostly automated download and setup of a new bottle preconfigured for Legendary. 
