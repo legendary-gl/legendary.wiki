@@ -1,6 +1,6 @@
 ## 0. Install CrossOver
 
-If you haven't already head over to the [CrossOver website](https://legendary.gl/crossover)* and obtain a copy. The [Free Trial](https://legendary.gl/crossover-trial) is fully functional, and any applications or bottles set up during the trial period will keep working even after it expires.
+If you haven't already head over to the [CrossOver website](https://legendary.gl/crossover)* and obtain a copy. The [Free Trial](https://legendary.gl/crossover-trial)* is fully functional, and any applications or bottles set up during the trial period will keep working even after it expires.
 
 CodeWeavers also provide a simple step-by-step tutorial to install CrossOver on your Mac: [How to install CrossOver Mac](https://legendary.gl/crossover-tutorial)*
 
