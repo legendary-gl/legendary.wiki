@@ -21,7 +21,7 @@ After doing so, running `legendary` should now work everywhere.
 ## Post-install
 After installing legendary using one of the methods described above, these are some basic commands to get you going:  
 `legendary auth` is the first command you should run. It is used to log into your Epic account (needed to get your game list, launch games, etc)  
-`legendary list-games` lists all the games in your account (as to why Battlefront 2 is not showing up, see [Issue #202](https://github.com/derrod/legendary/issues/202))  
+`legendary list` lists all the games in your account (as to why Battlefront 2 is not showing up, see [Issue #202](https://github.com/derrod/legendary/issues/202))  
 `legendary egl-sync` enables syncing games from the Epic Games Store.  
 `legendary launch` launches games (using the App Names you get from `list-games` and `list-installed`)  
 Lastly, all of those commands have plenty of switches and options, which can be listed by adding a `-h` to any command (e. g. `legendary launch -h`)
