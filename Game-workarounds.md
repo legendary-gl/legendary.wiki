@@ -1,4 +1,4 @@
-# This wiki page is outdated, please check https://github.com/CommandMC/EpicLinux/wiki instead
+# This wiki page is outdated, please see game-specific entries in the sidebar and https://github.com/CommandMC/EpicLinux/wiki instead
 
 ## This is a list of workarounds to get games running on Linux.
 This list generally assumes you're using Proton as described in the [Using Proton](https://github.com/derrod/legendary/wiki/Using-Proton) page of the wiki.
