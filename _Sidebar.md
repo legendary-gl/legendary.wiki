@@ -10,3 +10,4 @@
   * [CrossOver Setup](https://github.com/derrod/legendary/wiki/CrossOver-Setup-(macOS))
   * Game workarounds
     * [Tacoma](https://github.com/derrod/legendary/wiki/Tacoma-(macOS))
+    * [GTA V](https://github.com/derrod/legendary/wiki/GTA-V-(CrossOver-macOS))
