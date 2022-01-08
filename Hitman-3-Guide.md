@@ -1,3 +1,11 @@
+## Update
+
+As long as your selected WINE version has the fullscreen hack (fshack) and DXVK/vkd3d-proton is installed and up to date it should just work™. For versions without FSHack you can try the registry edits in the section below.
+
+**Note:** Due to lack of DX12 support on macOS this title will not work with CrossOver.
+
+---
+
 Getting Hitman 3 to run involves a few manual steps. This guide will run you through everything I needed to do to get it successfully running on Ubuntu 20.04 with wine-staging (6.0), DXVK 1.7.3, and vkd3d-proton 2.1. The Nvidia proprietary driver version was 460.32.
 
 Note that this is using stock wine-staging without any custom patches or enhancements, other wine versions may work better.
