@@ -4,8 +4,9 @@
 * Linux
   * [Available Linux Packages](https://github.com/derrod/legendary/wiki/Available-Linux-Packages)
   * [Game workarounds](https://github.com/derrod/legendary/wiki/Game-workarounds)
-    * [Elite: Dangerous](https://github.com/derrod/legendary/wiki/Game-workarounds#elite-dangerous)
     * [Hitman 3](https://github.com/derrod/legendary/wiki/Hitman-3-Guide)
     * [Battlefront 2](https://github.com/derrod/legendary/wiki/Star-Wars:-Battlefront-II)
 * macOS
   * [CrossOver Setup](https://github.com/derrod/legendary/wiki/CrossOver-Setup-(macOS))
+  * Game workarounds
+    * [Tacoma](https://github.com/derrod/legendary/wiki/Tacoma-(macOS))
