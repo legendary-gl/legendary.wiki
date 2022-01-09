@@ -9,5 +9,6 @@
 * macOS
   * [CrossOver Setup](https://github.com/derrod/legendary/wiki/CrossOver-Setup-(macOS))
   * Game workarounds
+    * [Borderlands 2 + derivates](https://github.com/derrod/legendary/wiki/Borderlands-2,-Pre-Sequel,-One-Shot-(macOS))
     * [GTA V](https://github.com/derrod/legendary/wiki/GTA-V-(CrossOver-macOS))
     * [Tacoma](https://github.com/derrod/legendary/wiki/Tacoma-(macOS))
