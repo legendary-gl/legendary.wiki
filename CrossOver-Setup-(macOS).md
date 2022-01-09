@@ -13,7 +13,7 @@ CodeWeavers also provide a simple step-by-step tutorials for (un-)installing Cro
 [How to install CrossOver Mac](https://www.codeweavers.com/support/wiki/mac/mactutorial/install?ad=892)  
 [How to remove Crossover from your Mac](https://www.codeweavers.com/support/wiki/mac/mactutorial/uninstall?ad=892)
 
-Finally, if you do with to purchase a copy of CrossOver you can save a bit _and_ support Legendary development by purchasing it through my [affiliate link](https://www.codeweavers.com/?ad=892) and use the coupon code `LEGENDARY15` on the [CodeWeavers Store](https://www.codeweavers.com/store?ad=892&dealcode=LEGENDARY15#cxmac) (clicking this link should apply the code automatically).
+Finally, if you do want to purchase a copy of CrossOver you can save a bit _and_ support Legendary development by purchasing it through my [affiliate link](https://www.codeweavers.com/?ad=892) and use the coupon code `LEGENDARY15` on the [CodeWeavers Store](https://www.codeweavers.com/store?ad=892&dealcode=LEGENDARY15#cxmac) (clicking this link should apply the code automatically).
 
 ## 1. Create Bottle
 First, select Bottle -> New Bottle in the menu bar or click the "plus" in the lower left corner:
