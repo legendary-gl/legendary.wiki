@@ -1,6 +1,6 @@
 ## Update
 
-As long as your selected WINE version has the fullscreen hack (fshack) and DXVK/vkd3d-proton is installed and up to date it should just work™. For versions without FSHack you can try the registry edits in the section below.
+As long as your selected WINE version has the fullscreen hack (fshack) and DXVK/vkd3d-proton is installed and up to date it should just work™. Best way to do this is via Lutris (which lets you download specific wine versions). For versions without FSHack you can try the registry edits in the section below.
 
 **Note:** Due to lack of DX12 support on macOS this title will not work with CrossOver.
 
