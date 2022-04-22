@@ -18,3 +18,4 @@
     * [GTA V](https://github.com/derrod/legendary/wiki/GTA-V-(CrossOver-macOS))
     * [Sid Meier's Civilization VI](https://github.com/derrod/legendary/wiki/Civilization-VI)
     * [Tacoma](https://github.com/derrod/legendary/wiki/Tacoma-(macOS))
+    * [XCOM 2](https://github.com/derrod/legendary/wiki/XCOM2)
