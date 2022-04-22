@@ -16,4 +16,5 @@
   * Game workarounds
     * [Borderlands 2 + derivates](https://github.com/derrod/legendary/wiki/Borderlands-2,-Pre-Sequel,-One-Shot-(macOS))
     * [GTA V](https://github.com/derrod/legendary/wiki/GTA-V-(CrossOver-macOS))
+    * [Sid Meier's Civilization VI](https://github.com/derrod/legendary/wiki/Civilization-VI)
     * [Tacoma](https://github.com/derrod/legendary/wiki/Tacoma-(macOS))
