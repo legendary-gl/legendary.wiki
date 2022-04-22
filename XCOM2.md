@@ -1,11 +1,10 @@
-By default launching XCOM2 with Legendary will do the same as with launching it with the Epic Store Launcher : it will actually launch the 2K Launcher.  
-But the 2K Launcher will require the installation of the Epic Store Launcher on your system to finally be able to launch the game itself.
-To work around this problem and be able to play your XCOM2 game with Legendary you will need to add :  
+By default XCOM 2 will launch the 2K Launcher, which will not recognise the game as being installed. Worse yet, even if it did it would try to run the Epic Launcher again. To work around it you can override the executable Legendary will launch via the config or command line:
 
-`--override-exe Binaries/Win64/XCom2.exe`  
- 
-To your Legendary command, by example on window 10 :  
-`legendary.exe launch theappname --override-exe Binaries/Win64/XCom2.exe`   
+#### Command line
+`legendary launch 3be3c4d681bc46b3b8b26c5df3ae0a18 --override-exe Binaries/Win64/XCom2.exe`
 
-With theappname being the xcom2 application name as seen when you list your game in Legendary with :   
-`legendary.exe list`
+#### Config
+```ini
+[3be3c4d681bc46b3b8b26c5df3ae0a18]
+override_exe = Binaries/Win64/XCom2.exe
+```
