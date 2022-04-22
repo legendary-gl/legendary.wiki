@@ -5,7 +5,7 @@ By default Civilization VI will launch the 2K Launcher, which will not recognise
 
 #### Config
 ```ini
-[Kinglet ]
+[Kinglet]
 override_exe = Base/Binaries/Win64EOS/CivilizationVI.exe
 ```
 
