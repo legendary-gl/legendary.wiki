@@ -1,11 +1,15 @@
 * [Home](https://github.com/derrod/legendary/wiki)
 * Windows
   * [Setup Instructions](https://github.com/derrod/legendary/wiki/Setup-Instructions)
+  * [Game workarounds](https://github.com/derrod/legendary/wiki/Game-workarounds)
+    * [Sid Meier's Civilization VI](https://github.com/derrod/legendary/wiki/Civilization-VI)
+    * [XCOM 2](https://github.com/derrod/legendary/wiki/XCOM2)
 * Linux
   * [Available Linux Packages](https://github.com/derrod/legendary/wiki/Available-Linux-Packages)
   * [Game workarounds](https://github.com/derrod/legendary/wiki/Game-workarounds)
     * [Battlefront 2](https://github.com/derrod/legendary/wiki/Star-Wars:-Battlefront-II)
     * [Hitman 3](https://github.com/derrod/legendary/wiki/Hitman-3-Guide)
+    * [Sid Meier's Civilization VI](https://github.com/derrod/legendary/wiki/Civilization-VI)
     * [XCOM 2](https://github.com/derrod/legendary/wiki/XCOM2)
 * macOS
   * [CrossOver Setup](https://github.com/derrod/legendary/wiki/CrossOver-Setup-(macOS))
