@@ -5,6 +5,7 @@
     * [Sid Meier's Civilization VI](https://github.com/derrod/legendary/wiki/Civilization-VI)
     * [XCOM 2](https://github.com/derrod/legendary/wiki/XCOM2)
     * [Bioshock 1 Remastered](https://github.com/derrod/legendary/wiki/Bioshock-1-Remastered)
+    * [Bioshock 2 Remastered](https://github.com/derrod/legendary/wiki/Bioshock-2-Remastered)
 * Linux
   * [Available Linux Packages](https://github.com/derrod/legendary/wiki/Available-Linux-Packages)
   * [Game workarounds](https://github.com/derrod/legendary/wiki/Game-workarounds)
