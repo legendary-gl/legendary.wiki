@@ -13,6 +13,8 @@
     * [Hitman 3](https://github.com/derrod/legendary/wiki/Hitman-3-Guide)
     * [Sid Meier's Civilization VI](https://github.com/derrod/legendary/wiki/Civilization-VI)
     * [XCOM 2](https://github.com/derrod/legendary/wiki/XCOM2)
+    * [Bioshock 1 Remastered](https://github.com/derrod/legendary/wiki/Bioshock-1-Remastered)
+    * [Bioshock 2 Remastered](https://github.com/derrod/legendary/wiki/Bioshock-2-Remastered)
 * macOS
   * [CrossOver Setup](https://github.com/derrod/legendary/wiki/CrossOver-Setup-(macOS))
   * Game workarounds
