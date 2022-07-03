@@ -19,6 +19,7 @@ Warframe on M1 Macs appears to be a bit of a challenge, as the default options i
 
 ## Performance and Known Issues
 
+- If you run into audio issues, try installing "Xact Engine 2010" into the Bottle
 - Some menus do not look correct on the MacBook Pro's 3:2 display
 - Shader compilation can be a significant issue until a cache is built up
     + Using the "Classic" renderer (default) appears to result in less stuttering issues and faster loading times
