@@ -4,16 +4,19 @@ Warframe on M1 Macs appears to be a bit of a challenge, as the default options i
 
 1. Create a new Windows 10 64-bit Bottle
 2. Enable DXVK
-3. Create Wine DLL overrides (open Wine settings, go to "Libraries", add the following and then click "Edit..." and select the corresponding option)
-    1. dwrite (disabled)
-    2. raspi32 (builtin, native)
-    3. wininet (builtin, native)
+3. Create Wine DLL override:
+    1. In CrossOver, click on the bottle and under "Control Panels" open "Wine Configuration"
+    2. Go to "Libraries", under "New override for library" enter `dwrite` and click "Add"
+    3. Click "Edit" and select "Disabled"
+    4. Click "OK" on both windows
 4. Install Warframe via Legendary: `legendary install warframe --platform Windows`
 5. Configure CrossOver in legendary: `legendary crossover warframe` and select the correct Bottle/Version
 6. Launch Warframe: `legendary launch warframe`
     1. The launcher will be blank due to website rendering not working, but the "I Agree" buttons will work
     2. The launcher will now download the actual game, this may take a while
     3. Once the download is finished, you can run the game and it should boot up!
+
+**Note:** After step 3 you can alternatively run the regular Warframe installer in CrossOver and then go directly to substep i. of step 6.
 
 *DLL overrides based on a post by Evan on the CrossOver site: ["getting warframe to work on macOS crossover 21"](https://www.codeweavers.com/compatibility/crossover/tips/warframe/getting-warframe-to-work-on-macos-crossover-21)*
 
