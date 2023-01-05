@@ -4,6 +4,7 @@
   * [Game workarounds](https://github.com/derrod/legendary/wiki/Game-workarounds)
     * [Bioshock 1 Remastered](https://github.com/derrod/legendary/wiki/Bioshock-1-Remastered)
     * [Bioshock 2 Remastered](https://github.com/derrod/legendary/wiki/Bioshock-2-Remastered)
+    * [Kerbal Space Program](https://github.com/derrod/legendary/wiki/Kerbal-Space-Program)
     * [Sid Meier's Civilization VI](https://github.com/derrod/legendary/wiki/Civilization-VI)
     * [XCOM 2](https://github.com/derrod/legendary/wiki/XCOM2)
 * Linux
@@ -13,6 +14,7 @@
     * [Bioshock 1 Remastered](https://github.com/derrod/legendary/wiki/Bioshock-1-Remastered)
     * [Bioshock 2 Remastered](https://github.com/derrod/legendary/wiki/Bioshock-2-Remastered)
     * [Hitman 3](https://github.com/derrod/legendary/wiki/Hitman-3-Guide)
+    * [Kerbal Space Program](https://github.com/derrod/legendary/wiki/Kerbal-Space-Program)
     * [Sid Meier's Civilization VI](https://github.com/derrod/legendary/wiki/Civilization-VI)
     * [XCOM 2](https://github.com/derrod/legendary/wiki/XCOM2)
 * macOS
@@ -22,6 +24,7 @@
     * [Bioshock 2 Remastered](https://github.com/derrod/legendary/wiki/Bioshock-2-Remastered)
     * [Borderlands 2 + derivates](https://github.com/derrod/legendary/wiki/Borderlands-2,-Pre-Sequel,-One-Shot-(macOS))
     * [GTA V](https://github.com/derrod/legendary/wiki/GTA-V-(CrossOver-macOS))
+    * [Kerbal Space Program](https://github.com/derrod/legendary/wiki/Kerbal-Space-Program)
     * [Sid Meier's Civilization VI](https://github.com/derrod/legendary/wiki/Civilization-VI)
     * [Tacoma](https://github.com/derrod/legendary/wiki/Tacoma-(macOS))
     * [Warframe](https://github.com/derrod/legendary/wiki/Warframe-macOS-(Apple-Silicon))
