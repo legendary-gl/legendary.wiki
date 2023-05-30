@@ -5,6 +5,7 @@
     * [Bioshock 1 Remastered](https://github.com/derrod/legendary/wiki/Bioshock-1-Remastered)
     * [Bioshock 2 Remastered](https://github.com/derrod/legendary/wiki/Bioshock-2-Remastered)
     * [Fallout: New Vegas](https://github.com/derrod/legendary/wiki/Fallout-New-Vegas)
+    * [Dishonored: Death of the Outsider]https://github.com/derrod/legendary/wiki/Dishonored-Death-of-the-Outsider)
     * [Kerbal Space Program](https://github.com/derrod/legendary/wiki/Kerbal-Space-Program)
     * [Sid Meier's Civilization VI](https://github.com/derrod/legendary/wiki/Civilization-VI)
     * [XCOM 2](https://github.com/derrod/legendary/wiki/XCOM2)
